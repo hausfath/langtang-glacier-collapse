@@ -66,7 +66,7 @@ ax2.set_xlim(1938, 2028)
 fig.suptitle("Warming at Langtang Lirung, Nepal", x=0.065, y=0.98,
              ha="left", fontsize=19, color=INK, fontweight="bold")
 fig.text(0.065, 0.922,
-         "ERA5 2 m temperature, grid cell 28.25°N 85.5°E (model elevation 4,322 m) — "
+         "ERA5 2 m temperature, grid cell 28.25°N 85.5°E (elevation 4,322 m) — "
          "the source zone of the Aug 26, 2026 glacier collapse",
          fontsize=11, color=DIM)
 fig.text(0.065, 0.015,
