@@ -1,0 +1,5 @@
+# internal working files, not part of the public analysis
+CLAUDE.md
+blog_post_draft.md
+.DS_Store
+__pycache__/
